@@ -28,12 +28,13 @@ Start at 720p for tests, then render the keeper at 1080p. Each platform tags ref
 
 ## Step 1: character sheet (Higgsfield Soul 2.0, prompt enhancer OFF)
 
-One **16:9** photograph (never 9:16: four full-length views get squeezed and the model starts pasting cut-outs onto a page). Use this shape:
+A **3:4** collage of four separate phone photos of the same person, taken by a friend against a plain grey wall. Shape:
 
-> One photograph on a seamless mid-grey studio paper backdrop, 16:9. Four views of the same [person] side by side: on the left a head-and-shoulders close-up facing the camera, then three full-length views at the same scale, head to feet in frame: front, right profile, back. Arms relaxed at the sides, neutral expression. [PERSON: ordinary physical description.] [OUTFIT = the video outfit, with wear.] PHOTOGRAPHY: shot on a medium-format digital camera, 85 mm at f/5.6 for the close-up, 50 mm at f/8 for the full-length views; soft even light from a large softbox, a soft natural shadow under the feet on the paper. Real skin: visible pores, fine facial hair, small marks, natural redness; never airbrushed, waxy or plastic. Fabric with real creases and wear. Natural colour, restrained saturation. No text, labels, logos or watermark.
+> A collage of four separate photos of the same [person], 3:4, all taken in a few minutes with an iPhone back camera by a friend, against a plain flat grey painted wall in bright daylight: a tight head-and-shoulders close-up looking straight into the lens, a waist-up front view, and two full-length views from head to sneakers, left profile and right profile. Arms relaxed, neutral to slightly bored expression. [PERSON.] [OUTFIT = video outfit, with wear.] Bright, even daylight from a big open doorway behind the camera, clean exposure, true-to-life colour, crisp sharp detail, straight out of the phone with no editing or filter. Real skin with pores, fine hairs, small marks and natural redness. No text, labels, logos or watermark.
 
 Rules:
-- **Always include the PHOTOGRAPHY block.** Without a real camera, lens and light, models render a flat, low-detail "printed page" look.
+- **Phone, daylight, crisp.** Describe a friend's iPhone in bright daylight, straight out of the camera. Do NOT write "medium-format", "film", "softbox", "studio paper" or "restrained/muted colour": those give a grey, matte, film-scanned veil that reads as a print, not a phone photo (seen 2026-12-19).
+- **Separate photos, not one wide frame.** Four photos in a collage, each with its own crop, look like a real casting set; one wide image with four figures looks like a cut-out page.
 - **Never write** "character reference sheet", "photorealistic", "family photo", "at home" or "high quality". The first makes it look like a printed sheet or collage, the home words fight the studio backdrop, and quality words pull toward plastic.
 - The outfit on the sheet is the outfit in the video.
 - Describe the person like someone on the subway, not an influencer: exact age, moles, uneven brows, nose and jaw shape, skin redness, real hair. Avoid "beautiful" and "model".
