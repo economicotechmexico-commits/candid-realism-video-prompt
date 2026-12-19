@@ -1,6 +1,6 @@
 # candid-realism-video-prompt
 
-A Claude skill that writes AI video prompts that look like real phone footage instead of an ad. It works with any video model that takes a text prompt and reference images (Happy Wan, Muse Video, Kling, Seedance, Veo and others).
+A Claude skill that writes AI video prompts that look like real phone footage instead of an ad. It recommends Higgsfield Soul 2.0 for the images, and Meta Muse 2.0, Happy Wan Prime or Seedance 2.6 for the video.
 
 **The core idea:** don't describe a beautiful shot. Describe a moment of real life, filmed by someone who was there. That means a person who doesn't perform for the camera, an off-camera filmer who makes small mistakes, worn and specific details, a live background, the room's own sound, and a character sheet that locks the face.
 

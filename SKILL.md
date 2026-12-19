@@ -1,11 +1,21 @@
 ---
 name: candid-realism-video-prompt
-description: Write an AI video prompt (Happy Wan, Muse, Kling, Seedance, Veo) that looks like real phone footage instead of an ad - candid moment, off-camera filmer, named camera flaws, room sound, character sheet and product references.
+description: Write an AI video prompt (Meta Muse 2.0, Happy Wan Prime, Seedance 2.6; images on Higgsfield Soul 2.0) that looks like real phone footage instead of an ad - candid moment, off-camera filmer, named camera flaws, room sound, character sheet and product references.
 ---
 
 # Candid realism video prompt
 
 Don't ask the model for a beautiful shot. Describe a moment of real life, filmed by someone who was there. With the same model and settings, this alone moves a clip from "looks like an ad" to "wait, is this real?".
+
+## Recommended models
+
+- **Images (character sheet, product shots, start frames):** Higgsfield Soul 2.0, with the prompt enhancer turned off. It keeps ordinary faces and real skin instead of beautifying them, and costs under a cent per image.
+- **Video:** any of these three, all of which take reference images:
+  - **Meta Muse 2.0** (Muse Video 2): the model this method was first proven on; 720p, native sound, cheapest of the three.
+  - **Happy Wan Prime:** strong faces and Spanish/English lip sync, up to 1080p.
+  - **Seedance 2.6:** good motion and product consistency.
+
+Start at 720p for tests, then render the keeper at 1080p. Each platform tags references differently (@Image1, @image_1, Image 1); use the one your platform expects.
 
 ## The 6 rules
 
@@ -16,12 +26,18 @@ Don't ask the model for a beautiful shot. Describe a moment of real life, filmed
 5. **The sound is the room's sound.** No music, no clean ad voice. List 3-4 specific room sounds, then two natural voices, the filmer's closer and louder, with hesitations and breaths and accurate lip sync. Let one line start on the tail of a laugh.
 6. **A character sheet locks the face.** Characters described only in text drift toward an average, too-pretty face.
 
-## Step 1: character sheet (image model, prompt enhancer OFF)
+## Step 1: character sheet (Higgsfield Soul 2.0, prompt enhancer OFF)
 
-One image on a plain mid-grey backdrop: a head-and-shoulders portrait plus full-length front, profile and back views at the same scale.
+One **16:9** photograph (never 9:16: four full-length views get squeezed and the model starts pasting cut-outs onto a page). Use this shape:
+
+> One photograph on a seamless mid-grey studio paper backdrop, 16:9. Four views of the same [person] side by side: on the left a head-and-shoulders close-up facing the camera, then three full-length views at the same scale, head to feet in frame: front, right profile, back. Arms relaxed at the sides, neutral expression. [PERSON: ordinary physical description.] [OUTFIT = the video outfit, with wear.] PHOTOGRAPHY: shot on a medium-format digital camera, 85 mm at f/5.6 for the close-up, 50 mm at f/8 for the full-length views; soft even light from a large softbox, a soft natural shadow under the feet on the paper. Real skin: visible pores, fine facial hair, small marks, natural redness; never airbrushed, waxy or plastic. Fabric with real creases and wear. Natural colour, restrained saturation. No text, labels, logos or watermark.
+
+Rules:
+- **Always include the PHOTOGRAPHY block.** Without a real camera, lens and light, models render a flat, low-detail "printed page" look.
+- **Never write** "character reference sheet", "photorealistic", "family photo", "at home" or "high quality". The first makes it look like a printed sheet or collage, the home words fight the studio backdrop, and quality words pull toward plastic.
 - The outfit on the sheet is the outfit in the video.
-- Describe the person the way you'd describe someone on the subway, not an influencer: exact age, moles, uneven brows, nose and jaw shape, skin redness, real hair. Avoid "beautiful" and "model".
-- Make two and keep the one whose age reads right.
+- Describe the person like someone on the subway, not an influencer: exact age, moles, uneven brows, nose and jaw shape, skin redness, real hair. Avoid "beautiful" and "model".
+- Make two and keep the one whose face and age read right.
 
 ## Step 2: product references
 
